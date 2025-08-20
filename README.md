@@ -10,3 +10,4 @@
 ## Project Info
 - Project No. = 3
 - Level = Beginner
+- Saved the model for deployment in project no. 20
